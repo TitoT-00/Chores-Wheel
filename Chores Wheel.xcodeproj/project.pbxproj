@@ -6,6 +6,18 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		593F5A8E2E556F3F00FC44EC /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 593F5A8D2E556F3F00FC44EC /* FirebaseAuth */; };
+		593F5A902E556F3F00FC44EC /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 593F5A8F2E556F3F00FC44EC /* FirebaseFirestore */; };
+		593F5A922E556F3F00FC44EC /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 593F5A912E556F3F00FC44EC /* FirebaseMessaging */; };
+		59A989652E55750000EF926C /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 59A989642E55750000EF926C /* FirebaseAuth */; };
+		59A989672E55750000EF926C /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 59A989662E55750000EF926C /* FirebaseCore */; };
+		59A989692E55750000EF926C /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 59A989682E55750000EF926C /* FirebaseFirestore */; };
+		59A9896B2E55750000EF926C /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 59A9896A2E55750000EF926C /* FirebaseMessaging */; };
+		E70C3084915F9FFD108DD7F8 /* Pods_Chores_WheelTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 379A0BF7692FBE8AB2A75087 /* Pods_Chores_WheelTests.framework */; };
+		F126E50351ECB216BB3C97C4 /* Pods_Chores_Wheel_Chores_WheelUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2DA54230D042BCC2447E2984 /* Pods_Chores_Wheel_Chores_WheelUITests.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		591529402D094DCB0007795C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,14 +36,30 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		2DA54230D042BCC2447E2984 /* Pods_Chores_Wheel_Chores_WheelUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Chores_Wheel_Chores_WheelUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		379A0BF7692FBE8AB2A75087 /* Pods_Chores_WheelTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Chores_WheelTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		5915292E2D094DC90007795C /* Chores Wheel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Chores Wheel.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		5915293F2D094DCB0007795C /* Chores WheelTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Chores WheelTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		591529492D094DCB0007795C /* Chores WheelUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Chores WheelUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA60775649A45159FABD434E /* Pods_Chores_Wheel.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Chores_Wheel.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		59E07CE02E55818200E7B433 /* Exceptions for "Chores Wheel" folder in "Chores Wheel" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5915292D2D094DC90007795C /* Chores Wheel */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		591529302D094DC90007795C /* Chores Wheel */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				59E07CE02E55818200E7B433 /* Exceptions for "Chores Wheel" folder in "Chores Wheel" target */,
+			);
 			path = "Chores Wheel";
 			sourceTree = "<group>";
 		};
@@ -52,6 +80,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				593F5A922E556F3F00FC44EC /* FirebaseMessaging in Frameworks */,
+				59A989672E55750000EF926C /* FirebaseCore in Frameworks */,
+				593F5A8E2E556F3F00FC44EC /* FirebaseAuth in Frameworks */,
+				593F5A902E556F3F00FC44EC /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +91,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				59A9896B2E55750000EF926C /* FirebaseMessaging in Frameworks */,
+				E70C3084915F9FFD108DD7F8 /* Pods_Chores_WheelTests.framework in Frameworks */,
+				59A989652E55750000EF926C /* FirebaseAuth in Frameworks */,
+				59A989692E55750000EF926C /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -66,6 +102,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F126E50351ECB216BB3C97C4 /* Pods_Chores_Wheel_Chores_WheelUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,6 +116,7 @@
 				591529422D094DCB0007795C /* Chores WheelTests */,
 				5915294C2D094DCB0007795C /* Chores WheelUITests */,
 				5915292F2D094DC90007795C /* Products */,
+				73D2CACE7695FD122055EBEC /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -90,6 +128,16 @@
 				591529492D094DCB0007795C /* Chores WheelUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		73D2CACE7695FD122055EBEC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AA60775649A45159FABD434E /* Pods_Chores_Wheel.framework */,
+				2DA54230D042BCC2447E2984 /* Pods_Chores_Wheel_Chores_WheelUITests.framework */,
+				379A0BF7692FBE8AB2A75087 /* Pods_Chores_WheelTests.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +160,10 @@
 			);
 			name = "Chores Wheel";
 			packageProductDependencies = (
+				593F5A8D2E556F3F00FC44EC /* FirebaseAuth */,
+				593F5A8F2E556F3F00FC44EC /* FirebaseFirestore */,
+				593F5A912E556F3F00FC44EC /* FirebaseMessaging */,
+				59A989662E55750000EF926C /* FirebaseCore */,
 			);
 			productName = "Chores Wheel";
 			productReference = 5915292E2D094DC90007795C /* Chores Wheel.app */;
@@ -121,6 +173,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 591529562D094DCB0007795C /* Build configuration list for PBXNativeTarget "Chores WheelTests" */;
 			buildPhases = (
+				873C97CEA485A294B282FFFF /* [CP] Check Pods Manifest.lock */,
 				5915293B2D094DCB0007795C /* Sources */,
 				5915293C2D094DCB0007795C /* Frameworks */,
 				5915293D2D094DCB0007795C /* Resources */,
@@ -134,8 +187,6 @@
 				591529422D094DCB0007795C /* Chores WheelTests */,
 			);
 			name = "Chores WheelTests";
-			packageProductDependencies = (
-			);
 			productName = "Chores WheelTests";
 			productReference = 5915293F2D094DCB0007795C /* Chores WheelTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -144,9 +195,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 591529592D094DCB0007795C /* Build configuration list for PBXNativeTarget "Chores WheelUITests" */;
 			buildPhases = (
+				71B5FA9950671BDA28FE53BF /* [CP] Check Pods Manifest.lock */,
 				591529452D094DCB0007795C /* Sources */,
 				591529462D094DCB0007795C /* Frameworks */,
 				591529472D094DCB0007795C /* Resources */,
+				2C5806D723D0AB88D25D1346 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -157,8 +210,6 @@
 				5915294C2D094DCB0007795C /* Chores WheelUITests */,
 			);
 			name = "Chores WheelUITests";
-			packageProductDependencies = (
-			);
 			productName = "Chores WheelUITests";
 			productReference = 591529492D094DCB0007795C /* Chores WheelUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -195,6 +246,9 @@
 			);
 			mainGroup = 591529252D094DC90007795C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				593F5A8C2E556F3F00FC44EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5915292F2D094DC90007795C /* Products */;
 			projectDirPath = "";
@@ -230,6 +284,70 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2C5806D723D0AB88D25D1346 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Chores Wheel-Chores WheelUITests/Pods-Chores Wheel-Chores WheelUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Chores Wheel-Chores WheelUITests/Pods-Chores Wheel-Chores WheelUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Chores Wheel-Chores WheelUITests/Pods-Chores Wheel-Chores WheelUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		71B5FA9950671BDA28FE53BF /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Chores Wheel-Chores WheelUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		873C97CEA485A294B282FFFF /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Chores WheelTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		5915292A2D094DC90007795C /* Sources */ = {
@@ -591,6 +709,55 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		593F5A8C2E556F3F00FC44EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		593F5A8D2E556F3F00FC44EC /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 593F5A8C2E556F3F00FC44EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		593F5A8F2E556F3F00FC44EC /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 593F5A8C2E556F3F00FC44EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		593F5A912E556F3F00FC44EC /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 593F5A8C2E556F3F00FC44EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		59A989642E55750000EF926C /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 593F5A8C2E556F3F00FC44EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		59A989662E55750000EF926C /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 593F5A8C2E556F3F00FC44EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		59A989682E55750000EF926C /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 593F5A8C2E556F3F00FC44EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		59A9896A2E55750000EF926C /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 593F5A8C2E556F3F00FC44EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 591529262D094DC90007795C /* Project object */;
 }
